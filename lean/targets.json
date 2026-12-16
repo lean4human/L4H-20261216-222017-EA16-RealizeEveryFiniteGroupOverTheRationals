@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-222017-EA16-RealizeEveryFiniteGroupOverTheRationals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "df31efe75f048f1c113505b021913650f542181c190f4cea99a3916bc3550bae",
+      "source": {
+        "revision": "8d2b3a7a17dc61c53ae38f420446189376b4f5f0",
+        "path": "README.md",
+        "sha256": "eef8110f70eee890087327513e20167ba2f91a19dd62e014b9b9ac8bfaf6912c",
+        "authors": [
+          "Olivier Wittenberg"
+        ],
+        "locator": "Abstract, PDF p. 1, opening sentence. Section 1.1, Introduction, PDF p. 2, first paragraph, the question beginning “do all finite groups appear as quotients of”.",
+        "prior_credit": "Olivier Wittenberg states the classical question in the cited notes. The original proposer and date are uncertain. David Hilbert established the symmetric and alternating cases in 1892. 维滕贝格在所引讲义中重述经典问题。最初的提出者和年份待考。希尔伯特于 1892 年确立了对称群与交错群的情形。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Given any finite group $G$, does there exist a finite Galois extension $L/\\mathbb{Q}$ with $G \\cong \\operatorname{Gal}(L/\\mathbb{Q})$? Equivalently, does every finite group occur as a continuous quotient of the absolute Galois group $\\operatorname{Gal}(\\overline{\\mathbb{Q}}/\\mathbb{Q})$?",
+          "title": "The classical inverse Galois problem",
+          "value": "The question asks how broad the finite quotients of the absolute Galois group of the rationals are. The formal target expresses a realization by a finite Galois subextension of a fixed algebraic closure, with a group isomorphism for each finite group."
+        },
+        "zh": {
+          "statement": "给定任意有限群 $G$，是否存在有限伽罗瓦扩张 $L/\\mathbb{Q}$，使得 $G \\cong \\operatorname{Gal}(L/\\mathbb{Q})$？等价地，每个有限群是否都能实现为绝对伽罗瓦群 $\\operatorname{Gal}(\\overline{\\mathbb{Q}}/\\mathbb{Q})$ 的连续商群？",
+          "title": "经典逆伽罗瓦问题",
+          "value": "这个问题探究有理数域的绝对伽罗瓦群能够有哪些有限商群。形式目标要求在固定的代数闭包中为每个有限群找到一个有限伽罗瓦子扩张，其伽罗瓦群与给定群同构。"
+        }
+      }
+    }
+  }
 }
